@@ -3,15 +3,28 @@ Advanced Data Science
 
 Course Goals
 ------------
-This tutorial enables participants to develop modern REST API interfaces in Pyhon and to make their own applications available as microservices. Beyond the basics of the FastAPI library, the tutorial focuses on: the development of validated data exchange models with pydantic, clean API architectures including authentication and error handling layers, and the inclusion of scalable Machine Learning models and LLMs that allow asynchronous requests.
 
-The tutorial is tailored towards participants with intermediate knowledge of Python.
-
+In this course, you will build a data analyis pipeline on given real-world data from the **health sector**. 
+Doing so, you will apply best practices on clean coding, testing, architecture and learn some advanced data analysis techniques.
+The tutorial is tailored towards participants with previous Python knowledge.
 
 .. toctree:: 
    :maxdepth: 1
 
-   links.rst
+   project.rst
+   data_ingestion.rst
+   get_icd_ops_data.rst
+   get_hospital_data.rst
+   ingestion_pipeline.rst
+
+Coming Soon
+-----------
+
+- REST API services
+- Deep Dive on Linear Regression
+- Clustering
+- Principal Component Analysis
+- Deployment
 
 
 --------------
