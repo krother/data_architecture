@@ -1,5 +1,5 @@
 
-name: deploy REST API course
+name: deploy data architecture course
 
 on:
   push:
@@ -29,6 +29,6 @@ jobs:
         port: 22
         key: ${{ secrets.SSH_PRIVATE_KEY }}
         source: build/html/*
-        target: /www/academis/rest_api
+        target: /www/academis/data_architecture
         rm: true
         strip_components: 2

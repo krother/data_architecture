@@ -24,4 +24,4 @@ The tutorial is tailored towards participants with intermediate knowledge of Pyt
    See `creativecommons.org <https://creativecommons.org/licenses/by-sa/4.0/>`__ for details
 
    Sources of this document can be found on
-   https://github.com/krother/advanced_data_science
+   https://github.com/krother/data_architecture
